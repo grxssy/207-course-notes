@@ -41,12 +41,6 @@ class Book extends BorrowableItem {}
 class DVD extends BorrowableItem {}
 
 
-' TODO: reference-only items cannot be borrowed at all. Decide how to say that
-'       in the diagram: a subclass, or an interface (e.g. "Borrowable") that
-'       only some items realize?
-
-' TODO: add Member and Librarian. What do they have in common? Add the common
-'       supertype if you think one is warranted.
 class Member {
     - id : int
     + heldItems : List<BorrowableItem>
@@ -57,7 +51,5 @@ class Librarian {
     addItem(item : Item) : bool
     waiveLateFee(member : Member) : void
 }
-
-' TODO: add the arrows between all of your types.
 
 @enduml
