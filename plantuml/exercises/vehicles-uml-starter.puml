@@ -26,7 +26,6 @@ abstract class Vehicle {
     # make : String
     + Vehicle(make : String)
     + maxSpeed() : int
-
 }
 
 class Car {
@@ -41,7 +40,7 @@ class ElectricCar {
     + charge() : void
 }
 
+Chargeable <|.. ElectricCar
 Vehicle <|-- Car
 Car <|-- ElectricCar
-Chargeable <|.. ElectricCar
 @enduml
