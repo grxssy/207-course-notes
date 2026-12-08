@@ -41,7 +41,7 @@ class ElectricCar {
     + charge() : void
 }
 
-Chargeable <|.. ElectricCar
-Car <|-- ElectricCar
 Vehicle <|-- Car
+Car <|-- ElectricCar
+Chargeable <|.. ElectricCar
 @enduml

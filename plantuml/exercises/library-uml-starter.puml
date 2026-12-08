@@ -35,6 +35,8 @@ abstract class BorrowableItem {
     + borrowItem() : void
 }
 
+abstract class ReferenceItem {}
+
 class Book {}
 class DVD {}
 
@@ -46,11 +48,12 @@ class Member {
 }
 
 class Librarian {
-    addItem(item : Item) : bool
-    waiveLateFee(member : Member) : void
+    + addItem(item : Item) : bool
+    + waiveLateFee(member : Member) : void
 }
 
-Item    <|-- BorrowableItem
+Item <|-- BorrowableItem
+Item <|-- ReferenceItem
 BorrowableItem <|-- Book
 BorrowableItem <|-- DVD
 @enduml
