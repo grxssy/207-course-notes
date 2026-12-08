@@ -28,9 +28,6 @@ abstract class Vehicle {
     + maxSpeed() : int
 
 }
-' TODO: add "abstract class Vehicle", "class Car", and "class ElectricCar"
-'       (with their fields and methods), then add the arrows between all four
-'       types.
 
 class Car {
     + Car(make : String)
