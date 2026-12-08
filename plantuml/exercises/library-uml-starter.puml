@@ -27,9 +27,7 @@ abstract class Item {
   + getCatalogueNumber() : String
 }
 
-' TODO: add boxes for Book and DVD. What differs between them — a whole class,
-'       or just the value of a loan-period field?
-abstract class BorrowableItem extends Item {
+abstract class BorrowableItem {
     # weeksBorrowable : int
     + onHold : bool
     + isBorrowed : bool
@@ -37,8 +35,8 @@ abstract class BorrowableItem extends Item {
     + borrowItem() : void
 }
 
-class Book extends BorrowableItem {}
-class DVD extends BorrowableItem {}
+class Book {}
+class DVD {}
 
 
 class Member {
@@ -52,4 +50,7 @@ class Librarian {
     waiveLateFee(member : Member) : void
 }
 
+Item    <|-- BorrowableItem
+BorrowableItem <|-- Book
+BorrowableItem <|-- DVD
 @enduml
