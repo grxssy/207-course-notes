@@ -73,8 +73,6 @@ public class Extractor {
     while (matcher.find()) {
       results.add(matcher.group(0));
     }
-    // TODO: get a Matcher for text from COURSE_CODE, then loop with find(),
-    //       adding matcher.group() to results each time.
     return results;
   }
 
@@ -106,7 +104,6 @@ public class Extractor {
    */
   public static String maskEmails(String text) {
     Matcher matcher = EMAIL.matcher(text);
-    // TODO: get a Matcher for text from EMAIL and return matcher.replaceAll(MASK).
     return matcher.replaceAll(MASK);
   }
 }

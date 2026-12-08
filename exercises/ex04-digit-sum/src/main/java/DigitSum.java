@@ -21,7 +21,6 @@ public class DigitSum {
      * @return the sum of its decimal digits
      */
     public static int digitSum(int n) {
-        // TODO: complete
         String[] digits = Integer.toString(n).split("");
         int sum = 0;
         int i = 0;
